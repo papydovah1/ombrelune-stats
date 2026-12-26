@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-26T21:47:00.882Z",
+  "publishedAt": "2026-12-26T21:47:23.056Z",
   "minTimestampMs": 1789828546947,
   "maxTimestampMs": 1798320570174,
   "totalMessages": 5161,
   "rules": {
-    "company": "arkana tcg",
+    "company": "providis",
     "allowedCompanies": "Ombrelune | Forge Ostankia | Le Contresort | Providis | Clauser | Banque | Arkana TCG | Cabinet Floravet | Hotel L'Obscurial",
     "aiConfidencePct": 95,
     "openKeyword": "Ombrelune ouvre ses porte",
