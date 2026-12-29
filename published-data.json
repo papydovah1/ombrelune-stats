@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-26T21:47:23.056Z",
+  "publishedAt": "2026-12-29T19:33:10.435Z",
   "minTimestampMs": 1789828546947,
-  "maxTimestampMs": 1798320570174,
-  "totalMessages": 5161,
+  "maxTimestampMs": 1798572018802,
+  "totalMessages": 5342,
   "rules": {
     "company": "providis",
     "allowedCompanies": "Ombrelune | Forge Ostankia | Le Contresort | Providis | Clauser | Banque | Arkana TCG | Cabinet Floravet | Hotel L'Obscurial",
@@ -108211,6 +108211,3533 @@
       "allowedCompany": true,
       "aiType": "OPEN",
       "aiConf": 0.9
+    },
+    {
+      "id": "1586504737161744407",
+      "timestamp": "2026-12-26T22:03:25.172000+00:00",
+      "timestampMs": 1798322605172,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "🌙😴Floravet' referme doucement ses portes, les animaux s'endorment et les plantes s'apaisent, Nous reviendrons demain, N'oubliez pas de prendre soin de vos animaux ! 🐭🌑 E.V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n 🌙😴Floravet' referme doucement ses portes, les animaux s'endorment et les plantes s'apaisent, Nous reviendrons demain, N'oubliez pas de prendre soin de vos animaux ! 🐭🌑 E.V \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586505681916403975",
+      "timestamp": "2026-12-26T22:07:10.419000+00:00",
+      "timestampMs": 1798322830419,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Morgana De Valombre est demander a la forge si disponible G.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Morgana De Valombre est demander a la forge si disponible G.M \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586506188659499209",
+      "timestamp": "2026-12-26T22:09:11.236000+00:00",
+      "timestampMs": 1798322951236,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒J.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒J.M \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586512363224436931",
+      "timestamp": "2026-12-26T22:33:43.367000+00:00",
+      "timestampMs": 1798324423367,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "La direction de la forge est demandée a son entreprise pour la livraison svp. N.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n La direction de la forge est demandée a son entreprise pour la livraison svp. N.M \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586516379379564545",
+      "timestamp": "2026-12-26T22:49:40.893000+00:00",
+      "timestampMs": 1798325380893,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🪶  L'Hotel l'Obscurial est à la recherche de nouveaux employés motivés et disponibles ! (Actuellement étudiants seulement), si vous avez l'âme d'un réceptionniste ou d'un Barman, Contactez-nous au 50556 🪶",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🪶  L'Hotel l'Obscurial est à la recherche de nouveaux employés motivés et disponibles ! (Actuellement étudiants seulement), si vous avez l'âme d'un réceptionniste ou d'un Barman, Contactez-nous au 50556 🪶 \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586517144328347720",
+      "timestamp": "2026-12-26T22:52:43.271000+00:00",
+      "timestampMs": 1798325563271,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST OUVERT ! 📢\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir !N.M&A.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST OUVERT ! 📢\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir !N.M&A.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586517630364155917",
+      "timestamp": "2026-12-26T22:54:39.151000+00:00",
+      "timestampMs": 1798325679151,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586523047316168705",
+      "timestamp": "2026-12-26T23:16:10.653000+00:00",
+      "timestampMs": 1798326970653,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux sont éveillés et les runes vibrent de puissance, la Forge Ostenkia est encore ouverte ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux sont éveillés et les runes vibrent de puissance, la Forge Ostenkia est encore ouverte ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586525904085983337",
+      "timestamp": "2026-12-26T23:27:31.760000+00:00",
+      "timestampMs": 1798327651760,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt !N.M&A.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt !N.M&A.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586528628672565268",
+      "timestamp": "2026-12-26T23:38:21.352000+00:00",
+      "timestampMs": 1798328301352,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "Mr. Devalmont est demandé à l'Ombrelune si disponible.\n-E.M.-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n Mr. Devalmont est demandé à l'Ombrelune si disponible.\n-E.M.- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586529506150064170",
+      "timestamp": "2026-12-26T23:41:50.559000+00:00",
+      "timestampMs": 1798328510559,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "Mr. DeValmont est devant l'Ombrelune et c'est fermé. Drake DeValmont",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n Mr. DeValmont est devant l'Ombrelune et c'est fermé. Drake DeValmont \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586530752978485300",
+      "timestamp": "2026-12-26T23:46:47.826000+00:00",
+      "timestampMs": 1798328807826,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "Rory Blackvein & Liliana Shinoda sont demandé à l'hôtel, s'il vous plaît. S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n Rory Blackvein & Liliana Shinoda sont demandé à l'hôtel, s'il vous plaît. S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586535943589068813",
+      "timestamp": "2026-12-27T00:07:25.364000+00:00",
+      "timestampMs": 1798330045364,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "Liliana Shinoda et Rory Blackvein sont attendu a l'hôtel merci Fenrik Drakeson",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n Liliana Shinoda et Rory Blackvein sont attendu a l'hôtel merci Fenrik Drakeson \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586536551226146839",
+      "timestamp": "2026-12-27T00:09:50.236000+00:00",
+      "timestampMs": 1798330190236,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Mr Mortis est demandé à la forge si disponible merci.\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Mr Mortis est demandé à la forge si disponible merci.\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586540531016802406",
+      "timestamp": "2026-12-27T00:25:39.092000+00:00",
+      "timestampMs": 1798331139092,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux sont éveillés et les runes vibrent de puissance, la Forge Ostenkia est encore ouverte ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux sont éveillés et les runes vibrent de puissance, la Forge Ostenkia est encore ouverte ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586541831410421772",
+      "timestamp": "2026-12-27T00:30:49.130000+00:00",
+      "timestampMs": 1798331449130,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C & R.B 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C & R.B 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586542853587206246",
+      "timestamp": "2026-12-27T00:34:52.836000+00:00",
+      "timestampMs": 1798331692836,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️J.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️J.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 0.9
+    },
+    {
+      "id": "1586545505289240769",
+      "timestamp": "2026-12-27T00:45:25.051000+00:00",
+      "timestampMs": 1798332325051,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C / R.B 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C / R.B 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586546962264760501",
+      "timestamp": "2026-12-27T00:51:12.421000+00:00",
+      "timestampMs": 1798332672421,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586548102754467991",
+      "timestamp": "2026-12-27T00:55:44.335000+00:00",
+      "timestampMs": 1798332944335,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nN.C / R.B 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nN.C / R.B 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true,
+      "aiType": "WARN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586549737216278621",
+      "timestamp": "2026-12-27T01:02:14.021000+00:00",
+      "timestampMs": 1798333334021,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes referme ses portes pour ce soir ! 🪙\nNous vous retrouverons demain et vous souhaitons une bonne nuit ! 🌙\nN.C / R.B 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes referme ses portes pour ce soir ! 🪙\nNous vous retrouverons demain et vous souhaitons une bonne nuit ! 🌙\nN.C / R.B 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586549924005159065",
+      "timestamp": "2026-12-27T01:02:58.555000+00:00",
+      "timestampMs": 1798333378555,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨J.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨J.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "WARN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586554185275670674",
+      "timestamp": "2026-12-27T01:19:54.521000+00:00",
+      "timestampMs": 1798334394521,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒 W.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒 W.G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586767569598029834",
+      "timestamp": "2026-12-27T15:27:49.308000+00:00",
+      "timestampMs": 1798385269308,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ C.A F.D\"",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ C.A F.D\" \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586768361075908771",
+      "timestamp": "2026-12-27T15:30:58.011000+00:00",
+      "timestampMs": 1798385458011,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostankia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\n— Kaito Rei",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostankia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\n— Kaito Rei \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586768412527304775",
+      "timestamp": "2026-12-27T15:31:10.278000+00:00",
+      "timestampMs": 1798385470278,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨ W.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨ W.G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586772233496567900",
+      "timestamp": "2026-12-27T15:46:21.268000+00:00",
+      "timestampMs": 1798386381268,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! A.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! A.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586775217726820596",
+      "timestamp": "2026-12-27T15:58:12.764000+00:00",
+      "timestampMs": 1798387092764,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ A.C F.D",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ A.C F.D \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586777175577600145",
+      "timestamp": "2026-12-27T16:05:59.552000+00:00",
+      "timestampMs": 1798387559552,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "Est ce qu'un employé de Providis serait disponible pour ce rendre au contresort s'il vous plaît \nIselyn G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n Est ce qu'un employé de Providis serait disponible pour ce rendre au contresort s'il vous plaît \nIselyn G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586777536665231453",
+      "timestamp": "2026-12-27T16:07:25.642000+00:00",
+      "timestampMs": 1798387645642,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "onsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— Kaito Rei",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n onsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— Kaito Rei \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586778283134165163",
+      "timestamp": "2026-12-27T16:10:23.614000+00:00",
+      "timestampMs": 1798387823614,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Une potion à récupérer ? Un ingrédient à trouver ? Ou simplement besoin d’un conseil ?\n\nLes portes du Claus’Er vous sont ouvertes.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Une potion à récupérer ? Un ingrédient à trouver ? Ou simplement besoin d’un conseil ?\n\nLes portes du Claus’Er vous sont ouvertes. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 0.9
+    },
+    {
+      "id": "1586779576669962262",
+      "timestamp": "2026-12-27T16:15:32.017000+00:00",
+      "timestampMs": 1798388132017,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\nW.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\nW.G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "WARN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586780104292311093",
+      "timestamp": "2026-12-27T16:17:37.812000+00:00",
+      "timestampMs": 1798388257812,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! \nA.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! \nA.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586780631994470631",
+      "timestamp": "2026-12-27T16:19:43.626000+00:00",
+      "timestampMs": 1798388383626,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "OFFRE EN COURS:\nRamenez minimum 24 Racines d'asphodèles et bénéficier d'une 1 Vitalis offerte par tranche de 10 Vitalis acheté.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n OFFRE EN COURS:\nRamenez minimum 24 Racines d'asphodèles et bénéficier d'une 1 Vitalis offerte par tranche de 10 Vitalis acheté. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586780788555522049",
+      "timestamp": "2026-12-27T16:20:20.953000+00:00",
+      "timestampMs": 1798388420953,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪W.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪W.G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586782037073731714",
+      "timestamp": "2026-12-27T16:25:18.623000+00:00",
+      "timestampMs": 1798388718623,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "Vak Snow est demandé au contre sort \n\nMelhia Olyona",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n Vak Snow est demandé au contre sort \n\nMelhia Olyona \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "OTHER",
+      "aiConf": 1
+    },
+    {
+      "id": "1586784061815394304",
+      "timestamp": "2026-12-27T16:33:21.359000+00:00",
+      "timestampMs": 1798389201359,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Rebonjour, \nLes commandes de: Melione Dawson, D.Emberfall, T.Valcoren, K.Nocthys, R.Bothwell, V.Valraven, A.rosier, I.Dovahkiin\n\nDrago S.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Rebonjour, \nLes commandes de: Melione Dawson, D.Emberfall, T.Valcoren, K.Nocthys, R.Bothwell, V.Valraven, A.rosier, I.Dovahkiin\n\nDrago S. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586786967490662431",
+      "timestamp": "2026-12-27T16:44:54.126000+00:00",
+      "timestampMs": 1798389894126,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "Kairos Anokha est demandé à Providis\n~ La Direction",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n Kairos Anokha est demandé à Providis\n~ La Direction \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586787078505627752",
+      "timestamp": "2026-12-27T16:45:20.594000+00:00",
+      "timestampMs": 1798389920594,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Le clauser est de nouveau en mesure de prendre vos commandes de VITALIS, n'hésitez pas a passé commande.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Le clauser est de nouveau en mesure de prendre vos commandes de VITALIS, n'hésitez pas a passé commande. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586789268578246788",
+      "timestamp": "2026-12-27T16:54:02.748000+00:00",
+      "timestampMs": 1798390442748,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "Kaos Crucielis  est demandé à Providis\n~ La Direction",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n Kaos Crucielis  est demandé à Providis\n~ La Direction \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586789815993639045",
+      "timestamp": "2026-12-27T16:56:13.262000+00:00",
+      "timestampMs": 1798390573262,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRa.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRa.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586791045021311170",
+      "timestamp": "2026-12-27T17:01:06.285000+00:00",
+      "timestampMs": 1798390866285,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nVenez profiter de nos produits avant qu'il ne soit trop tard !\n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nVenez profiter de nos produits avant qu'il ne soit trop tard !\n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586792276183617578",
+      "timestamp": "2026-12-27T17:05:59.817000+00:00",
+      "timestampMs": 1798391159817,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨J.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨J.M \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586793700447756310",
+      "timestamp": "2026-12-27T17:11:39.388000+00:00",
+      "timestampMs": 1798391499388,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRa.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRa.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586795532171477044",
+      "timestamp": "2026-12-27T17:18:56.105000+00:00",
+      "timestampMs": 1798391936105,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "📦 Plusieurs commandes sont prêtes au Claus’Er !\n\nPensez à venir les récupérer. 🌿⚜️ Vex",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n 📦 Plusieurs commandes sont prêtes au Claus’Er !\n\nPensez à venir les récupérer. 🌿⚜️ Vex \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586796435532419124",
+      "timestamp": "2026-12-27T17:22:31.483000+00:00",
+      "timestampMs": 1798392151483,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nRa.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nRa.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586796898155626568",
+      "timestamp": "2026-12-27T17:24:21.781000+00:00",
+      "timestampMs": 1798392261781,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune continue de vous accueillir ! ✨\nBaguettes, boombox, boîtes magiques, lettres et plus encore! Venez découvrir l'ensemble de nos produits !\n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune continue de vous accueillir ! ✨\nBaguettes, boombox, boîtes magiques, lettres et plus encore! Venez découvrir l'ensemble de nos produits !\n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586797176674193408",
+      "timestamp": "2026-12-27T17:25:28.185000+00:00",
+      "timestampMs": 1798392328185,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 j.m",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 j.m \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586797783158096046",
+      "timestamp": "2026-12-27T17:27:52.782000+00:00",
+      "timestampMs": 1798392472782,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRa.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRa.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586801390913720331",
+      "timestamp": "2026-12-27T17:42:12.938000+00:00",
+      "timestampMs": 1798393332938,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine !\n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine !\n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586802510860001431",
+      "timestamp": "2026-12-27T17:46:39.954000+00:00",
+      "timestampMs": 1798393599954,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️j.m",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️j.m \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586802630162645155",
+      "timestamp": "2026-12-27T17:47:08.398000+00:00",
+      "timestampMs": 1798393628398,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒 \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586802925034930257",
+      "timestamp": "2026-12-27T17:48:18.701000+00:00",
+      "timestampMs": 1798393698701,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Le Claus’Er ferme ses portes pour aujourd’hui.\n\nNous vous remercions pour votre confiance et vous souhaitons une excellente soirée.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Le Claus’Er ferme ses portes pour aujourd’hui.\n\nNous vous remercions pour votre confiance et vous souhaitons une excellente soirée. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586803345975279686",
+      "timestamp": "2026-12-27T17:49:59.061000+00:00",
+      "timestampMs": 1798393799061,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ S.D'G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ S.D'G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586812147105529867",
+      "timestamp": "2026-12-27T18:24:57.414000+00:00",
+      "timestampMs": 1798395897414,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586815732325417042",
+      "timestamp": "2026-12-27T18:39:12.197000+00:00",
+      "timestampMs": 1798396752197,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\n— Blake ♡",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\n— Blake ♡ \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586816192411078808",
+      "timestamp": "2026-12-27T18:41:01.890000+00:00",
+      "timestampMs": 1798396861890,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586818048046800909",
+      "timestamp": "2026-12-27T18:48:24.308000+00:00",
+      "timestampMs": 1798397304308,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586819231054565610",
+      "timestamp": "2026-12-27T18:53:06.359000+00:00",
+      "timestampMs": 1798397586359,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586820400002900121",
+      "timestamp": "2026-12-27T18:57:45.058000+00:00",
+      "timestampMs": 1798397865058,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Eirik Olsen es demander a la forge si disponible\n\nBlake Hope",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Eirik Olsen es demander a la forge si disponible\n\nBlake Hope \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586822018265907273",
+      "timestamp": "2026-12-27T19:04:10.882000+00:00",
+      "timestampMs": 1798398250882,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨J.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨J.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true,
+      "aiType": "WARN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586822805411078318",
+      "timestamp": "2026-12-27T19:07:18.552000+00:00",
+      "timestampMs": 1798398438552,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586823781261774929",
+      "timestamp": "2026-12-27T19:11:11.213000+00:00",
+      "timestampMs": 1798398671213,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586824959391695003",
+      "timestamp": "2026-12-27T19:15:52.101000+00:00",
+      "timestampMs": 1798398952101,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "🌿 Une potion à récupérer ? Un ingrédient à trouver ? Ou simplement besoin d’un conseil ?\n\nLes portes du Claus’Er vous sont ouvertes. ⚜️ Vex",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n 🌿 Une potion à récupérer ? Un ingrédient à trouver ? Ou simplement besoin d’un conseil ?\n\nLes portes du Claus’Er vous sont ouvertes. ⚜️ Vex \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586824986998480957",
+      "timestamp": "2026-12-27T19:15:58.683000+00:00",
+      "timestampMs": 1798398958683,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nRH.Z💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nRH.Z💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586825819978862743",
+      "timestamp": "2026-12-27T19:19:17.281000+00:00",
+      "timestampMs": 1798399157281,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— Blake♡",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— Blake♡ \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586825942922432522",
+      "timestamp": "2026-12-27T19:19:46.593000+00:00",
+      "timestampMs": 1798399186593,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRH.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRH.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586827789472899173",
+      "timestamp": "2026-12-27T19:27:06.845000+00:00",
+      "timestampMs": 1798399626845,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Drago est demandé au clauser\nVex",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Drago est demandé au clauser\nVex \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586832990993129737",
+      "timestamp": "2026-12-27T19:47:46.984000+00:00",
+      "timestampMs": 1798400866984,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "☕🌿 Le Claus’Er est désormais fermé.\n\nNotre équipe vous retrouvera très bientôt pour répondre à vos demandes et préparer vos commandes. ⚜️ Vex",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n ☕🌿 Le Claus’Er est désormais fermé.\n\nNotre équipe vous retrouvera très bientôt pour répondre à vos demandes et préparer vos commandes. ⚜️ Vex \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586835852804489216",
+      "timestamp": "2026-12-27T19:59:09.293000+00:00",
+      "timestampMs": 1798401549293,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ L.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ L.G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586838465771741256",
+      "timestamp": "2026-12-27T20:09:32.273000+00:00",
+      "timestampMs": 1798402172273,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️ L.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️ L.G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586838663453479053",
+      "timestamp": "2026-12-27T20:10:19.404000+00:00",
+      "timestampMs": 1798402219404,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ L.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ L.G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586846887959597101",
+      "timestamp": "2026-12-27T20:43:00.279000+00:00",
+      "timestampMs": 1798404180279,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "🌙🌿 Les animaux se réveillent, les plantes s'agitent et Floravet' ouvre ses portes en cette belle soirée ! Besoin de recenser, soigner, acheter des baumes et des vitamines ou offrir un toilettage à vos animaux ? Venez nous voir ! 🌸🐾 E.V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n 🌙🌿 Les animaux se réveillent, les plantes s'agitent et Floravet' ouvre ses portes en cette belle soirée ! Besoin de recenser, soigner, acheter des baumes et des vitamines ou offrir un toilettage à vos animaux ? Venez nous voir ! 🌸🐾 E.V \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586847206290493451",
+      "timestamp": "2026-12-27T20:44:16.175000+00:00",
+      "timestampMs": 1798404256175,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "Ivar Sitwell est demandé à Floravet' si disponible. E.V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n Ivar Sitwell est demandé à Floravet' si disponible. E.V \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586849409893666913",
+      "timestamp": "2026-12-27T20:53:01.555000+00:00",
+      "timestampMs": 1798404781555,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nVenez profiter de nos produits avant qu'il ne soit trop tard!\nS.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nVenez profiter de nos produits avant qu'il ne soit trop tard!\nS.M \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586850549377146881",
+      "timestamp": "2026-12-27T20:57:33.229000+00:00",
+      "timestampMs": 1798405053229,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1586851690273833131",
+      "timestamp": "2026-12-27T21:02:05.240000+00:00",
+      "timestampMs": 1798405325240,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine\nS.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine\nS.M \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586852374260224162",
+      "timestamp": "2026-12-27T21:04:48.315000+00:00",
+      "timestampMs": 1798405488315,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST OUVERT ! 📢\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! kaelis astralis",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST OUVERT ! 📢\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! kaelis astralis \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586855614393622830",
+      "timestamp": "2026-12-27T21:17:40.823000+00:00",
+      "timestampMs": 1798406260823,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "🌙😴Floravet' referme doucement ses portes, les animaux s'endorment et les plantes s'apaisent, Nous reviendrons demain, N'oubliez pas de prendre soin de vos animaux ! 🐭🌑 E.V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n 🌙😴Floravet' referme doucement ses portes, les animaux s'endorment et les plantes s'apaisent, Nous reviendrons demain, N'oubliez pas de prendre soin de vos animaux ! 🐭🌑 E.V \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586858468218904629",
+      "timestamp": "2026-12-27T21:29:01.228000+00:00",
+      "timestampMs": 1798406941228,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS FERME SES PORTES ! 📢\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt !  k a",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS FERME SES PORTES ! 📢\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt !  k a \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586863140476555416",
+      "timestamp": "2026-12-27T21:47:35.181000+00:00",
+      "timestampMs": 1798408055181,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ L.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ L.G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586864492682281193",
+      "timestamp": "2026-12-27T21:52:57.572000+00:00",
+      "timestampMs": 1798408377572,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "Rory Blackvein est demandé à l'hôtel, s'il vous plaît. S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n Rory Blackvein est demandé à l'hôtel, s'il vous plaît. S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586866088820351018",
+      "timestamp": "2026-12-27T21:59:18.121000+00:00",
+      "timestampMs": 1798408758121,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "La direction du clauser est demandé devant son etablissement merci \n\nMelhia Olyona",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n La direction du clauser est demandé devant son etablissement merci \n\nMelhia Olyona \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586867485603401831",
+      "timestamp": "2026-12-27T22:04:51.140000+00:00",
+      "timestampMs": 1798409091140,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️S.D'G. /  L.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️S.D'G. /  L.G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586875028710891602",
+      "timestamp": "2026-12-27T22:34:49.557000+00:00",
+      "timestampMs": 1798410889557,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ L.G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ L.G \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586875327320428687",
+      "timestamp": "2026-12-27T22:36:00.751000+00:00",
+      "timestampMs": 1798410960751,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Les Intendants de l'académie sont demandés à la forge pour reception d'une commande - E.Olsen",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Les Intendants de l'académie sont demandés à la forge pour reception d'une commande - E.Olsen \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586876570478444759",
+      "timestamp": "2026-12-27T22:40:57.143000+00:00",
+      "timestampMs": 1798411257143,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune vous informe ✨\nPlusieurs postes sont à pourvoir au sein de l'entreprise! Si vous êtes intéressé, n'hésitez pas à nous contacter au 62771 ou au 24727!\n- La Direction",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune vous informe ✨\nPlusieurs postes sont à pourvoir au sein de l'entreprise! Si vous êtes intéressé, n'hésitez pas à nous contacter au 62771 ou au 24727!\n- La Direction \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586876808991875228",
+      "timestamp": "2026-12-27T22:41:54.009000+00:00",
+      "timestampMs": 1798411314009,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune vous informe ✨\nUne session permis sera organisée la semaine de lundi, le nombre de places étant limité, les inscrits seront prioritaires!\n- La Direction",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune vous informe ✨\nUne session permis sera organisée la semaine de lundi, le nombre de places étant limité, les inscrits seront prioritaires!\n- La Direction \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586880844553789592",
+      "timestamp": "2026-12-27T22:57:56.162000+00:00",
+      "timestampMs": 1798412276162,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1586883131212828692",
+      "timestamp": "2026-12-27T23:07:01.344000+00:00",
+      "timestampMs": 1798412821344,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "Nyxara Nocthys est demandé à l'hôtel, si disponible. S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n Nyxara Nocthys est demandé à l'hôtel, si disponible. S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1586883766054293585",
+      "timestamp": "2026-12-27T23:09:32.702000+00:00",
+      "timestampMs": 1798412972702,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🪶 L'Hotel l'Obscurial est à la recherche de nouveaux employés motivés et disponibles ! Adultes ou étudiants, si tu as l'âme d'un réceptionniste ou d'un Barman, n'hésite pas ! 🪶\nContact Soren D'Gheyme : 50556, Mme Eunwol Lee-Black : 10733, Mr Fenrik Drakeson : 40485",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🪶 L'Hotel l'Obscurial est à la recherche de nouveaux employés motivés et disponibles ! Adultes ou étudiants, si tu as l'âme d'un réceptionniste ou d'un Barman, n'hésite pas ! 🪶\nContact Soren D'Gheyme : 50556, Mme Eunwol Lee-Black : 10733, Mr Fenrik Drakeson : 40485 \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587132845627932864",
+      "timestamp": "2026-12-28T15:39:17.900000+00:00",
+      "timestampMs": 1798472357900,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨\nIselyn G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨\nIselyn G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587139462595481742",
+      "timestamp": "2026-12-28T16:05:35.508000+00:00",
+      "timestampMs": 1798473935508,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "La direction du clauser est demandé devant leur entreprise \n\nMelhia.O",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n La direction du clauser est demandé devant leur entreprise \n\nMelhia.O \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587139667130585289",
+      "timestamp": "2026-12-28T16:06:24.273000+00:00",
+      "timestampMs": 1798473984273,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\nIselyn G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\nIselyn G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587140382699823144",
+      "timestamp": "2026-12-28T16:09:14.878000+00:00",
+      "timestampMs": 1798474154878,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L'Ombrelune vous informe qu'elle effectue une session permis balai la semaine de Lundi aux alentours de 19h45. Merci de préparer une tenue de vol ainsi qu'un bloc-notes et rendez-vous à l'Arène ! ✨\n-La Direction-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L'Ombrelune vous informe qu'elle effectue une session permis balai la semaine de Lundi aux alentours de 19h45. Merci de préparer une tenue de vol ainsi qu'un bloc-notes et rendez-vous à l'Arène ! ✨\n-La Direction- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587141475169341497",
+      "timestamp": "2026-12-28T16:13:35.343000+00:00",
+      "timestampMs": 1798474415343,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪\nIselyn G",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪\nIselyn G \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587146644854673508",
+      "timestamp": "2026-12-28T16:34:07.892000+00:00",
+      "timestampMs": 1798475647892,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Melthia. O. est demandé au clauser \n\nMerci \n\nEmy L.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Melthia. O. est demandé au clauser \n\nMerci \n\nEmy L. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587152639169143017",
+      "timestamp": "2026-12-28T16:57:57.048000+00:00",
+      "timestampMs": 1798477077048,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587152744190316564",
+      "timestamp": "2026-12-28T16:58:22.087000+00:00",
+      "timestampMs": 1798477102087,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nE.Olsen",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nE.Olsen \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587152960222400605",
+      "timestamp": "2026-12-28T16:59:13.593000+00:00",
+      "timestampMs": 1798477153593,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! A.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! A.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1587156646990454804",
+      "timestamp": "2026-12-28T17:13:52.587000+00:00",
+      "timestampMs": 1798478032587,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587156821573894157",
+      "timestamp": "2026-12-28T17:14:34.211000+00:00",
+      "timestampMs": 1798478074211,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRH.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587157648099508390",
+      "timestamp": "2026-12-28T17:17:51.270000+00:00",
+      "timestampMs": 1798478271270,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Mr Thorne est demandé à la Forge pour reception de sa commande - E.Olsen",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Mr Thorne est demandé à la Forge pour reception de sa commande - E.Olsen \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587158136966615153",
+      "timestamp": "2026-12-28T17:19:47.825000+00:00",
+      "timestampMs": 1798478387825,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙RAPPEL : L'Ombrelune vous informe qu'elle effectue une session permis balai la semaine de Lundi aux alentours de 19h45. Merci de préparer une tenue de vol ainsi qu'un bloc-notes et rendez-vous à l'Arène ! ✨\n-La Direction-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙RAPPEL : L'Ombrelune vous informe qu'elle effectue une session permis balai la semaine de Lundi aux alentours de 19h45. Merci de préparer une tenue de vol ainsi qu'un bloc-notes et rendez-vous à l'Arène ! ✨\n-La Direction- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587158484963561623",
+      "timestamp": "2026-12-28T17:21:10.794000+00:00",
+      "timestampMs": 1798478470794,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nRH.Z💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nRH.Z💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587159864973598762",
+      "timestamp": "2026-12-28T17:26:39.814000+00:00",
+      "timestampMs": 1798478799814,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "☀️🌿 Les animaux se réveillent, les plantes s'agitent et Floravet' ouvre ses portes en cette nouvelle journée ! Besoin de recenser, soigner, acheter des baumes et des vitamines ou offrir un toilettage pour vos Animaux ? Venez nous voir ! 🌸🐾 E.V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n ☀️🌿 Les animaux se réveillent, les plantes s'agitent et Floravet' ouvre ses portes en cette nouvelle journée ! Besoin de recenser, soigner, acheter des baumes et des vitamines ou offrir un toilettage pour vos Animaux ? Venez nous voir ! 🌸🐾 E.V \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587160400007401588",
+      "timestamp": "2026-12-28T17:28:47.376000+00:00",
+      "timestampMs": 1798478927376,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRH.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRH.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587161219847037009",
+      "timestamp": "2026-12-28T17:32:02.841000+00:00",
+      "timestampMs": 1798479122841,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nVenez profiter de nos produits avant qu'il ne soit trop tard!\n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nVenez profiter de nos produits avant qu'il ne soit trop tard!\n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587161545174163467",
+      "timestamp": "2026-12-28T17:33:20.405000+00:00",
+      "timestampMs": 1798479200405,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! \nA.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! \nA.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1587161700346363935",
+      "timestamp": "2026-12-28T17:33:57.401000+00:00",
+      "timestampMs": 1798479237401,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587163234501132358",
+      "timestamp": "2026-12-28T17:40:03.172000+00:00",
+      "timestampMs": 1798479603172,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587163284380061940",
+      "timestamp": "2026-12-28T17:40:15.064000+00:00",
+      "timestampMs": 1798479615064,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "Information importante pour l’adoption d’animaux marins :🐬 🫍 \n\nAvant de passer à Floravet’ rapprochez vous des sirènes et tritons afin d’effectuer le rituel de double lien.\n\nSans quoi nous ne pourrons pas prendre en charge votre animal.\n\n🐾  Merci de votre compréhension",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n Information importante pour l’adoption d’animaux marins :🐬 🫍 \n\nAvant de passer à Floravet’ rapprochez vous des sirènes et tritons afin d’effectuer le rituel de double lien.\n\nSans quoi nous ne pourrons pas prendre en charge votre animal.\n\n🐾  Merci de votre compréhension \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587163414638239856",
+      "timestamp": "2026-12-28T17:40:46.120000+00:00",
+      "timestampMs": 1798479646120,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "📢 Floravet' RECRUTE ! \n 🐾 Tu es adultes ou élèves de A3 et + ? Tu aimes les animaux ? Tu as un attrait pour la médecine magique ? \n 🌿 Envoie ta candidature au : 37895 - Eldric Vale",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n 📢 Floravet' RECRUTE ! \n 🐾 Tu es adultes ou élèves de A3 et + ? Tu aimes les animaux ? Tu as un attrait pour la médecine magique ? \n 🌿 Envoie ta candidature au : 37895 - Eldric Vale \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587163622784893212",
+      "timestamp": "2026-12-28T17:41:35.746000+00:00",
+      "timestampMs": 1798479695746,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "Rory Blackvein est demandé à Floravet' si disponible. E.V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n Rory Blackvein est demandé à Floravet' si disponible. E.V \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587170265916244119",
+      "timestamp": "2026-12-28T18:07:59.592000+00:00",
+      "timestampMs": 1798481279592,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune est toujours Ouvert ! ✨\nNous tenons à vous informer, chers citoyens, que nous fermerons nos portes vers 19h15.\n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune est toujours Ouvert ! ✨\nNous tenons à vous informer, chers citoyens, que nous fermerons nos portes vers 19h15.\n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587172397386174677",
+      "timestamp": "2026-12-28T18:16:27.774000+00:00",
+      "timestampMs": 1798481787774,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine\n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine\n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587173217661886475",
+      "timestamp": "2026-12-28T18:19:43.343000+00:00",
+      "timestampMs": 1798481983343,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "🦥 🌥️Floravet' referme ses portes après cette journée ensoleillé, Pas de panique nous reviendront dans la soirée !🌞🌺",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n 🦥 🌥️Floravet' referme ses portes après cette journée ensoleillé, Pas de panique nous reviendront dans la soirée !🌞🌺 \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587173604758659105",
+      "timestamp": "2026-12-28T18:21:15.634000+00:00",
+      "timestampMs": 1798482075634,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "🌼🦝 Floravet rappelle aux habitants de Rivenguard que le recensement et la vaccination de leur animal, familier, compagnon, protégé ou autre est obligatoire que ce soit chez nous et au ministère. 🐦‍⬛🌻 \nLa Direction de Floravet'",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n 🌼🦝 Floravet rappelle aux habitants de Rivenguard que le recensement et la vaccination de leur animal, familier, compagnon, protégé ou autre est obligatoire que ce soit chez nous et au ministère. 🐦‍⬛🌻 \nLa Direction de Floravet' \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587178375401701408",
+      "timestamp": "2026-12-28T18:40:13.044000+00:00",
+      "timestampMs": 1798483213044,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 La session permis de ce jour débutera dans quelques minutes à l'Arène. Veuillez préparer un bloc-notes ainsi qu'une tenue de vol ! ✨\n- La Direction -",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 La session permis de ce jour débutera dans quelques minutes à l'Arène. Veuillez préparer un bloc-notes ainsi qu'une tenue de vol ! ✨\n- La Direction - \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587179268612292691",
+      "timestamp": "2026-12-28T18:43:46.002000+00:00",
+      "timestampMs": 1798483426002,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ Fenrik Drakeson",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ Fenrik Drakeson \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587179928464392434",
+      "timestamp": "2026-12-28T18:46:23.323000+00:00",
+      "timestampMs": 1798483583323,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "Nyxara Nocthys, Eldrick Vale, Sylvara Elveryn sont demander a l'hôtel si disponible merci Fenrik Drakeson",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n Nyxara Nocthys, Eldrick Vale, Sylvara Elveryn sont demander a l'hôtel si disponible merci Fenrik Drakeson \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587180105237663746",
+      "timestamp": "2026-12-28T18:47:05.469000+00:00",
+      "timestampMs": 1798483625469,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Une potion à récupérer ? Un ingrédient à trouver ? Ou simplement besoin d’un conseil ?\n\nLes portes du Claus’Er vous sont ouvertes\n\nEmy L.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Une potion à récupérer ? Un ingrédient à trouver ? Ou simplement besoin d’un conseil ?\n\nLes portes du Claus’Er vous sont ouvertes\n\nEmy L. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587180628263051447",
+      "timestamp": "2026-12-28T18:49:10.168000+00:00",
+      "timestampMs": 1798483750168,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️\nBriar D & Iris V",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🔮 La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! 🍷🕯️\nBriar D & Iris V \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587182431348203602",
+      "timestamp": "2026-12-28T18:56:20.057000+00:00",
+      "timestampMs": 1798484180057,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nE.Olsen",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nE.Olsen \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587184076668932271",
+      "timestamp": "2026-12-28T19:02:52.332000+00:00",
+      "timestampMs": 1798484572332,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 \nBriar D.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 \nBriar D. \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587186001317728386",
+      "timestamp": "2026-12-28T19:10:31.204000+00:00",
+      "timestampMs": 1798485031204,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\nBriar D.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\nBriar D. \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587187191900012729",
+      "timestamp": "2026-12-28T19:15:15.061000+00:00",
+      "timestampMs": 1798485315061,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒\nBriar D.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 💤 Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. 🌙🔒\nBriar D. \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587188275851034714",
+      "timestamp": "2026-12-28T19:19:33.495000+00:00",
+      "timestampMs": 1798485573495,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Le Claus’Er ferme ses portes pour aujourd’hui.\n\nNous vous remercions pour votre confiance et vous souhaitons une excellente soirée.\n\nEmy L.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Le Claus’Er ferme ses portes pour aujourd’hui.\n\nNous vous remercions pour votre confiance et vous souhaitons une excellente soirée.\n\nEmy L. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587189336712028233",
+      "timestamp": "2026-12-28T19:23:46.424000+00:00",
+      "timestampMs": 1798485826424,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ Fenrik Drakeson",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ Fenrik Drakeson \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587199956437967095",
+      "timestamp": "2026-12-28T20:05:58.364000+00:00",
+      "timestampMs": 1798488358364,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "Floravet' vous accueille en ce début de soirée, Les hiboux se font entendre et les criquets crient dans la nuit! Recensement d'animaux pas fait? Besoin de conseil pour soigner vos animaux?  L.A",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n Floravet' vous accueille en ce début de soirée, Les hiboux se font entendre et les criquets crient dans la nuit! Recensement d'animaux pas fait? Besoin de conseil pour soigner vos animaux?  L.A \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587204253867577537",
+      "timestamp": "2026-12-28T20:23:02.951000+00:00",
+      "timestampMs": 1798489382951,
+      "embeds": [
+        {
+          "title": "Cabinet Floravet",
+          "description": "Floravet' referme doucement ses portes, les animaux s'endorment et les plantes s'apaisent, Nous reviendrons demain, N'oubliez pas de prendre soin de vos animaux !   L.A",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Cabinet Floravet \n Floravet' referme doucement ses portes, les animaux s'endorment et les plantes s'apaisent, Nous reviendrons demain, N'oubliez pas de prendre soin de vos animaux !   L.A \n Annonce d'entreprise",
+      "companyKey": "cabinet floravet",
+      "companyName": "Cabinet Floravet",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587229929366487146",
+      "timestamp": "2026-12-28T22:05:04.467000+00:00",
+      "timestampMs": 1798495504467,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\n✒️ S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587234872307618012",
+      "timestamp": "2026-12-28T22:24:42.956000+00:00",
+      "timestampMs": 1798496682956,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️ S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️ S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587236301608984777",
+      "timestamp": "2026-12-28T22:30:23.728000+00:00",
+      "timestampMs": 1798497023728,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🪶 L'Hotel l'Obscurial est à la recherche de nouveaux employés motivés et disponibles (Étudiants Seulement) ! Si tu as l'âme d'un réceptionniste ou d'un Barman, n'hésite pas ! 🪶\nContact Mr Soren D'Gheyme : 50556, Mme Eunwol Lee-Black : 10733, Mr Fenrik Drakeson : 40485",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🪶 L'Hotel l'Obscurial est à la recherche de nouveaux employés motivés et disponibles (Étudiants Seulement) ! Si tu as l'âme d'un réceptionniste ou d'un Barman, n'hésite pas ! 🪶\nContact Mr Soren D'Gheyme : 50556, Mme Eunwol Lee-Black : 10733, Mr Fenrik Drakeson : 40485 \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587249874037113059",
+      "timestamp": "2026-12-28T23:24:19.647000+00:00",
+      "timestampMs": 1798500259647,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 Les candidats ayant réussi leurs permis peuvent se présenter à l'Ombrelune dans 5 minutes !✨ \n-B.L-",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 Les candidats ayant réussi leurs permis peuvent se présenter à l'Ombrelune dans 5 minutes !✨ \n-B.L- \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587250419162153072",
+      "timestamp": "2026-12-28T23:26:29.615000+00:00",
+      "timestampMs": 1798500389615,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ S.D'G.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n 🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ S.D'G. \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587256029689815131",
+      "timestamp": "2026-12-28T23:48:47.269000+00:00",
+      "timestampMs": 1798501727269,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! A.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! A.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "OPEN",
+      "aiConf": 1
+    },
+    {
+      "id": "1587259747114029280",
+      "timestamp": "2026-12-29T00:03:33.572000+00:00",
+      "timestampMs": 1798502613572,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nE.Olsen",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\nE.Olsen \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587262593838350377",
+      "timestamp": "2026-12-29T00:14:52.284000+00:00",
+      "timestampMs": 1798503292284,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! \n\nA.N",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! \n\nA.N \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true,
+      "aiType": "CLOSE",
+      "aiConf": 1
+    },
+    {
+      "id": "1587263243066413087",
+      "timestamp": "2026-12-29T00:17:27.072000+00:00",
+      "timestampMs": 1798503447072,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Dame Yumeko est demandée a la forge si disponible.\nM.S",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Dame Yumeko est demandée a la forge si disponible.\nM.S \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587266469077717197",
+      "timestamp": "2026-12-29T00:30:16.213000+00:00",
+      "timestampMs": 1798504216213,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! J-C",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n La nuit promet quelques merveilles, et certaines ne se trouvent dans aucun grimoire… Prenez place au Contresort, votre prochaine découverte se cache peut-être au fond de votre assiette ! J-C \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587269844007526471",
+      "timestamp": "2026-12-29T00:43:40.859000+00:00",
+      "timestampMs": 1798505020859,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nE.Olsen",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\nE.Olsen \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587270236082544831",
+      "timestamp": "2026-12-29T00:45:14.337000+00:00",
+      "timestampMs": 1798505114337,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "Le Contresort est toujours là pour vous régaler ! N'hésitez pas à venir faire une petite pause gourmande ! J-C",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n Le Contresort est toujours là pour vous régaler ! N'hésitez pas à venir faire une petite pause gourmande ! J-C \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587272718552662097",
+      "timestamp": "2026-12-29T00:55:06.204000+00:00",
+      "timestampMs": 1798505706204,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! J-C",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! J-C \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587273711709593725",
+      "timestamp": "2026-12-29T00:59:02.991000+00:00",
+      "timestampMs": 1798505942991,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587273957697126421",
+      "timestamp": "2026-12-29T01:00:01.639000+00:00",
+      "timestampMs": 1798506001639,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. J-C",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n Même les meilleurs enchanteurs ont besoin de repos ! Les casseroles sont rangées, les grimoires refermés et les fourneaux mis sous scellés jusqu'à nouvel ordre. J-C \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587277645719281788",
+      "timestamp": "2026-12-29T01:14:40.932000+00:00",
+      "timestampMs": 1798506880932,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes est toujours ouverte ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nN.C💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587278275024257167",
+      "timestamp": "2026-12-29T01:17:10.970000+00:00",
+      "timestampMs": 1798507030970,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Les fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥 G.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Les fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥 G.M \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587281218003800145",
+      "timestamp": "2026-12-29T01:28:52.631000+00:00",
+      "timestampMs": 1798507732631,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nN.C 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque refermera ses portes dans 5min, profitez en avant qu'il ne soit trop tard ! 🪙\nN.C 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587281405187203263",
+      "timestamp": "2026-12-29T01:29:37.259000+00:00",
+      "timestampMs": 1798507777259,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— Blake  ♡",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— Blake  ♡ \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587281584808136736",
+      "timestamp": "2026-12-29T01:30:20.084000+00:00",
+      "timestampMs": 1798507820084,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "La garde es demander a la forge si disponible",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n La garde es demander a la forge si disponible \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587282341850521763",
+      "timestamp": "2026-12-29T01:33:20.577000+00:00",
+      "timestampMs": 1798508000577,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes referme ses portes pour ce soir ! 🪙\nNous vous retrouverons demain et vous souhaitons une bonne nuit ! 🌙\nN.C 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes referme ses portes pour ce soir ! 🪙\nNous vous retrouverons demain et vous souhaitons une bonne nuit ! 🌙\nN.C 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587283324953432265",
+      "timestamp": "2026-12-29T01:37:14.967000+00:00",
+      "timestampMs": 1798508234967,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Jayden Riven es demander a la forge si disponible",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Jayden Riven es demander a la forge si disponible \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587486647828881519",
+      "timestamp": "2026-12-29T15:05:10.918000+00:00",
+      "timestampMs": 1798556710918,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\nC.A F.D",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🏨 L’Hôtel l’Obscurial vous ouvre ses portes.\n🛏️ Chambres élégantes,🍷 bar raffiné et 🎶 ambiance musicale chaleureuse sont à votre disposition afin de vous offrir une expérience unique.\n🌙 Venez profiter d’un moment hors du temps… avant qu’il ne soit trop tard.\nC.A F.D \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587486892218126490",
+      "timestamp": "2026-12-29T15:06:09.185000+00:00",
+      "timestampMs": 1798556769185,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nE. FdL.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌙 L’Ombrelune vous ouvre ses portes! ✨\nTout y est.. Boîtes magiques, tickets à gratter, lettres, balai,...\nE. FdL. \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587493017625825361",
+      "timestamp": "2026-12-29T15:30:29.596000+00:00",
+      "timestampMs": 1798558229596,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "La direction du Clauser est attendue devant son établissement pour la réception de sa commande, si disponible.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n La direction du Clauser est attendue devant son établissement pour la réception de sa commande, si disponible. \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587493914875658371",
+      "timestamp": "2026-12-29T15:34:03.517000+00:00",
+      "timestampMs": 1798558443517,
+      "embeds": [
+        {
+          "title": "Ombrelune",
+          "description": "🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine\nE. FdL.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Ombrelune \n 🌒 Les portes de L’Ombrelune se referment… ✨\nLes baguettes ont trouvé leurs mains, les balais leurs cavaliers.\nMerci à tous nos voyageurs d’avoir saisi leurs trésors enchantés avant que la magie ne s’éclipse. \nA la prochaine\nE. FdL. \n Annonce d'entreprise",
+      "companyKey": "ombrelune",
+      "companyName": "Ombrelune",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587495296571547760",
+      "timestamp": "2026-12-29T15:39:32.939000+00:00",
+      "timestampMs": 1798558772939,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️ Fenrik Drakeson",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🏨 L’Hôtel l’Obscurial est toujours ouvert.\n⏳ Profitez dès maintenant de nos services et de notre atmosphère singulière avant qu’il ne soit trop tard… ✒️ Fenrik Drakeson \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587499839518937121",
+      "timestamp": "2026-12-29T15:57:36.062000+00:00",
+      "timestampMs": 1798559856062,
+      "embeds": [
+        {
+          "title": "Hotel L'Obscurial",
+          "description": "\"🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ Fenrik Drakeson",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Hotel L'Obscurial \n \"🕯️ Les lumières de l’Hôtel l’Obscurial s’éteignent peu à peu…\n🌙 Les portes ferment pour cette nuit, jusqu’à ce que la lune nous permette de vous accueillir à nouveau.\n⏳ Prenez garde aux ombres jusqu’à votre prochain passage parmi nous.\n✒️ Fenrik Drakeson \n Annonce d'entreprise",
+      "companyKey": "hotel l'obscurial",
+      "companyName": "Hotel L'Obscurial",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587503073155358923",
+      "timestamp": "2026-12-29T16:10:27.021000+00:00",
+      "timestampMs": 1798560627021,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "⚜️ Besoin de nos services ?\n\nLe Claus’Er est ouvert et prêt à vous accueillir. N’hésitez pas à venir nous rencontrer.\n🌿 Vex",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n ⚜️ Besoin de nos services ?\n\nLe Claus’Er est ouvert et prêt à vous accueillir. N’hésitez pas à venir nous rencontrer.\n🌿 Vex \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587504155365474456",
+      "timestamp": "2026-12-29T16:14:45.040000+00:00",
+      "timestampMs": 1798560885040,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\n— M.T",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLes fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostenkia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥\n— M.T \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587508522575335446",
+      "timestamp": "2026-12-29T16:32:06.264000+00:00",
+      "timestampMs": 1798561926264,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRa.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes vous ouvre ses portes ! 🪙\nVenez échanger vos pièces, effectuer vos renouvellements ou tenter votre chance avec nos tickets à gratter !\nRa.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587509539601784885",
+      "timestamp": "2026-12-29T16:36:08.742000+00:00",
+      "timestampMs": 1798562168742,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— m.t",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Bonsoir ✨\nLe feu s’éteint et le métal se repose, la Forge Ostankia ferme ses portes. Nous vous tiendrons informé de la prochaine réouverture ! 🔥\n— m.t \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587511389570727991",
+      "timestamp": "2026-12-29T16:43:29.809000+00:00",
+      "timestampMs": 1798562609809,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "Kairos Anokha est demandé à Providis   ~ La Direction",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n Kairos Anokha est demandé à Providis   ~ La Direction \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587513531111047291",
+      "timestamp": "2026-12-29T16:52:00.392000+00:00",
+      "timestampMs": 1798563120392,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587514964854448301",
+      "timestamp": "2026-12-29T16:57:42.223000+00:00",
+      "timestampMs": 1798563462223,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Toutes les commandes prioritaires sont prête a être recupérer.\nDrago S.",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Toutes les commandes prioritaires sont prête a être recupérer.\nDrago S. \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587516434001690645",
+      "timestamp": "2026-12-29T17:03:32.495000+00:00",
+      "timestampMs": 1798563812495,
+      "embeds": [
+        {
+          "title": "Banque",
+          "description": "🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRa.Z 💫",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Banque \n 🪙 La Banque des Arcanes referme ses portes pour le moment ! 🪙\nNous vous retrouverons un peu plus tard dans la soirée !\nRa.Z 💫 \n Annonce d'entreprise",
+      "companyKey": "banque",
+      "companyName": "Banque",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587516921883009197",
+      "timestamp": "2026-12-29T17:05:28.815000+00:00",
+      "timestampMs": 1798563928815,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🍽️ Le Contresort est toujours là pour vous régaler ! 🍲 N'hésitez pas à venir faire une petite pause gourmande ! 🍪 Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587519221984919773",
+      "timestamp": "2026-12-29T17:14:37.202000+00:00",
+      "timestampMs": 1798564477202,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587521182398161078",
+      "timestamp": "2026-12-29T17:22:24.601000+00:00",
+      "timestampMs": 1798564944601,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪Josh.H",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪Josh.H \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587526224568123434",
+      "timestamp": "2026-12-29T17:42:26.748000+00:00",
+      "timestampMs": 1798566146748,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Plusieurs commandes sont prêtes au Claus’Er !🌿\n\nThaleon Valcoren, Thaleon Valcoren, Julius Graves, Ava Jensen, Kael Draven, Ilyra Vael, rhaelor vaelkor, Marcus Banner, Nyx Vance, Iselyn Grigorievitch\n\nPensez à venir les récupérer. Sinclair.S💥",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Plusieurs commandes sont prêtes au Claus’Er !🌿\n\nThaleon Valcoren, Thaleon Valcoren, Julius Graves, Ava Jensen, Kael Draven, Ilyra Vael, rhaelor vaelkor, Marcus Banner, Nyx Vance, Iselyn Grigorievitch\n\nPensez à venir les récupérer. Sinclair.S💥 \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587531242423976088",
+      "timestamp": "2026-12-29T18:02:23.098000+00:00",
+      "timestampMs": 1798567343098,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "Plusieurs commandes sont prêtes au Claus’Er !🌿\n\nRhaeziel Zhaelor, AEDAN HOLLOWAY, Akiko Nightfall, Kayde Night, Nymera Cooper, Iskar Dovahkiin\n\nPensez à venir les récupérer. Sinclair.S💥",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n Plusieurs commandes sont prêtes au Claus’Er !🌿\n\nRhaeziel Zhaelor, AEDAN HOLLOWAY, Akiko Nightfall, Kayde Night, Nymera Cooper, Iskar Dovahkiin\n\nPensez à venir les récupérer. Sinclair.S💥 \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587532548765122833",
+      "timestamp": "2026-12-29T18:07:34.554000+00:00",
+      "timestampMs": 1798567654554,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! - A.Valcoren",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! - A.Valcoren \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587533482123464766",
+      "timestamp": "2026-12-29T18:11:17.084000+00:00",
+      "timestampMs": 1798567877084,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨ Melhia Olyona",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🪄 Les cuillères s'agitent, les épices frétillent et quelques étincelles s'échappent déjà des cuisines… Il semblerait que le Contresort ouvre et que notre serveur ait quelque chose à vous concocter ! 🍯✨ Melhia Olyona \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587537183093555350",
+      "timestamp": "2026-12-29T18:25:59.464000+00:00",
+      "timestampMs": 1798568759464,
+      "embeds": [
+        {
+          "title": "Clauser",
+          "description": "🌙 Le Claus’Er ferme ses portes pour aujourd’hui.\n\nNous vous remercions pour votre confiance et vous souhaitons une excellente soirée. ⚜️🌿 Sinclair.S💥",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Clauser \n 🌙 Le Claus’Er ferme ses portes pour aujourd’hui.\n\nNous vous remercions pour votre confiance et vous souhaitons une excellente soirée. ⚜️🌿 Sinclair.S💥 \n Annonce d'entreprise",
+      "companyKey": "clauser",
+      "companyName": "Clauser",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587540405795295262",
+      "timestamp": "2026-12-29T18:38:47.816000+00:00",
+      "timestampMs": 1798569527816,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "Le Contresort est toujours là pour vous régaler !  N'hésitez pas à venir faire une petite pause gourmande !  Melhia Olyona",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n Le Contresort est toujours là pour vous régaler !  N'hésitez pas à venir faire une petite pause gourmande !  Melhia Olyona \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587540978049360010",
+      "timestamp": "2026-12-29T18:41:04.252000+00:00",
+      "timestampMs": 1798569664252,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS EST TOUJOURS OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! - A.Valcoren",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS EST TOUJOURS OUVERT ! 📢\n\nNous vous attendons pour tout rachat de vos caisses et de vos ressources.\n\n📦 Venez nous voir chez Providis, nous serons ravis de vous accueillir ! - A.Valcoren \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587543778435010671",
+      "timestamp": "2026-12-29T18:52:11.916000+00:00",
+      "timestampMs": 1798570331916,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\n\nMelhia.O",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🕯️ Le Contresort s'apprête à tirer le rideau dans quelques minutes ! Dépêchez-vous, il est encore temps de profiter d'une dernière douceur ! 🍪✨\n\nMelhia.O \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587543814573400184",
+      "timestamp": "2026-12-29T18:52:20.532000+00:00",
+      "timestampMs": 1798570340532,
+      "embeds": [
+        {
+          "title": "Forge Ostankia",
+          "description": "Les fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostankia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥G.M",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Forge Ostankia \n Les fourneaux s’éveillent et les runes vibrent de puissance, la Forge Ostankia ouvre ses portes ! ⚒️Nous sommes disponibles pour toutes commandes, révision et retrait ! 🔥G.M \n Annonce d'entreprise",
+      "companyKey": "forge ostankia",
+      "companyName": "Forge Ostankia",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587545143748071437",
+      "timestamp": "2026-12-29T18:57:37.432000+00:00",
+      "timestampMs": 1798570657432,
+      "embeds": [
+        {
+          "title": "Le Contresort",
+          "description": "🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪\nMelhia Olyona",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Le Contresort \n 🧹 Les comptoirs retrouvent leur calme, les dernières miettes disparaissent comme par magie… Le Contresort prend une petite pause avant de reprendre ses enchantements ! ✨🍪\nMelhia Olyona \n Annonce d'entreprise",
+      "companyKey": "le contresort",
+      "companyName": "Le Contresort",
+      "allowedCompany": true
+    },
+    {
+      "id": "1587550853747974145",
+      "timestamp": "2026-12-29T19:20:18.802000+00:00",
+      "timestampMs": 1798572018802,
+      "embeds": [
+        {
+          "title": "Providis",
+          "description": "📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! - A.Valcoren",
+          "fields": [],
+          "footer": {
+            "text": "Annonce d'entreprise"
+          }
+        }
+      ],
+      "fullText": "Providis \n 📢 PROVIDIS FERME SES PORTES ! 📢\n\nMerci à toutes et à tous d'être venus nous rendre visite aujourd'hui !\n\n📦 Providis est désormais fermé. Nous vous retrouverons très bientôt ! - A.Valcoren \n Annonce d'entreprise",
+      "companyKey": "providis",
+      "companyName": "Providis",
+      "allowedCompany": true
     }
   ]
 }
